@@ -1,0 +1,6 @@
+my_list = list((1, 2, 3))
+my_tuple = tuple([4, 5, 6])
+my_dict = dict(name="Jitansh", roll_no=1041)
+print(my_list)
+print(my_tuple)
+print(my_dict)
